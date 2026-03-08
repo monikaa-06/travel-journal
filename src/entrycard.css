@@ -1,0 +1,91 @@
+/* Card pastel accent colors rotate */
+.entry-card:nth-child(5n+1) { --card-accent: #e8d5f5; --card-border: #d4b8f0; }
+.entry-card:nth-child(5n+2) { --card-accent: #d6eaff; --card-border: #aed4f8; }
+.entry-card:nth-child(5n+3) { --card-accent: #d4f0e4; --card-border: #9ed8be; }
+.entry-card:nth-child(5n+4) { --card-accent: #fff0d6; --card-border: #f5d89a; }
+.entry-card:nth-child(5n+5) { --card-accent: #fde0ea; --card-border: #f0afc4; }
+
+.entry-card {
+  background: var(--card-accent, #f5f0ff);
+  border: 1.5px solid var(--card-border, #e0d0f5);
+  border-radius: 16px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.entry-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(100,60,140,0.12);
+}
+
+.entry-card-img-wrap { width: 100%; height: 180px; overflow: hidden; }
+
+.entry-card-img {
+  width: 100%; height: 100%; object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.entry-card:hover .entry-card-img { transform: scale(1.05); }
+
+.entry-card-body {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  flex: 1;
+}
+
+.entry-card-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.entry-card-location {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  color: #7c5cbf;
+}
+
+.entry-card-date {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 11px;
+  color: #bbb;
+}
+
+.entry-card-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  font-weight: 400;
+  color: #3d2c5e;
+  margin: 0;
+  line-height: 1.3;
+}
+
+.entry-card-preview {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 300;
+  color: #888;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.entry-card-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+
+.entry-card-tag {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  color: #9b7fc7;
+  background: rgba(255,255,255,0.6);
+  border-radius: 20px;
+  padding: 3px 10px;
+}
